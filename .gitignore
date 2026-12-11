@@ -1,0 +1,17 @@
+# Bao cao, slide ca nhan va tep sao luu (khong day len GitHub cong khai)
+BaoCao/
+*.docx
+*.pptx
+*.pdf
+*.bak
+
+# Cong cu tro ly cuc bo & thu muc build tam
+.agents/
+_site/
+node_modules/
+
+# Tep he thong Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
